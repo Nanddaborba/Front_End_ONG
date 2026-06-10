@@ -55,7 +55,7 @@ const LoginScreen = () => {
         setTipoUsuario("funcionario");
 
         // REDIRECIONA
-        router.replace("/feedFuncionario");
+        router.replace("/(tabs)/feedFuncionario");
 
       } else {
 

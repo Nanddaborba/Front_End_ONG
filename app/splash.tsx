@@ -10,7 +10,7 @@ export default function SplashScreens() {
 
     useEffect(() => {
         const timeout = setTimeout(() => {
-           router.replace("/feedUsuario"); // ajuste conforme sua estrutura
+           router.replace("/(tabs)/feedUsuario"); // ajuste conforme sua estrutura
         }, 3000);
 
         return () => clearTimeout(timeout);
